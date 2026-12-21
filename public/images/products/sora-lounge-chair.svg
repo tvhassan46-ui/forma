@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F0EA"/>
+      <stop offset=".55" stop-color="#EBE6DD"/>
+      <stop offset="1" stop-color="#DDD5C8"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".35" cy=".2" r=".8">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  <rect width="1000" height="1250" fill="url(#light)"/>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity=".06"/>
+  <rect x="58" y="58" width="884" height="1134" fill="none" stroke="#292A27" stroke-opacity=".09"/>
+  <ellipse cx="500" cy="1050" rx="330" ry="46" fill="#292A27" opacity=".08"/>
+  <g fill="none" stroke="#6E5C4B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M330 850 L300 1080 M690 850 L720 1080 M365 975 L655 975" fill="none"/>
+    <rect x="320" y="520" width="360" height="220" rx="70" fill="#E4DBCF" transform="rotate(-8 500 630)"/>
+    <rect x="345" y="740" width="340" height="130" rx="55" fill="#E4DBCF" transform="rotate(-4 515 805)"/>
+    <path d="M280 760 C250 760 250 700 290 690 L330 680 M740 710 C770 700 770 650 730 640 L690 630" fill="none"/></g>
+</svg>

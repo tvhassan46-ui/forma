@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3F0EA"/>
+      <stop offset=".55" stop-color="#EBE6DD"/>
+      <stop offset="1" stop-color="#DDD5C8"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".35" cy=".2" r=".8">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect width="1000" height="1250" fill="url(#bg)"/>
+  <rect width="1000" height="1250" fill="url(#light)"/>
+  <rect width="1000" height="1250" filter="url(#grain)" opacity=".06"/>
+  <rect x="58" y="58" width="884" height="1134" fill="none" stroke="#292A27" stroke-opacity=".09"/>
+  <ellipse cx="500" cy="1050" rx="330" ry="46" fill="#292A27" opacity=".08"/>
+  <g fill="none" stroke="#6E5C4B" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <rect x="185" y="530" width="630" height="360" rx="12" fill="#E4DBCF"/>
+    <path d="M500 545 L500 875 M225 760 L775 760" fill="none" stroke-width="10"/>
+    <g fill="none" stroke-width="6" opacity=".7">
+      <path d="M250 555 L250 745 M280 555 L280 745 M310 555 L310 745 M340 555 L340 745 M370 555 L370 745 M400 555 L400 745 M430 555 L430 745 M460 555 L460 745"/>
+      <path d="M540 555 L540 745 M570 555 L570 745 M600 555 L600 745 M630 555 L630 745 M660 555 L660 745 M690 555 L690 745 M720 555 L720 745 M750 555 L750 745"/>
+      <path d="M250 785 L250 865 M280 785 L280 865 M310 785 L310 865 M340 785 L340 865 M370 785 L370 865 M400 785 L400 865 M430 785 L430 865 M460 785 L460 865"/>
+      <path d="M540 785 L540 865 M570 785 L570 865 M600 785 L600 865 M630 785 L630 865 M660 785 L660 865 M690 785 L690 865 M720 785 L720 865 M750 785 L750 865"/>
+    </g>
+    <path d="M230 890 L230 1000 M770 890 L770 1000" fill="none" stroke-width="18"/></g>
+</svg>
